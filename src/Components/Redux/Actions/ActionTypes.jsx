@@ -1,0 +1,1 @@
+export const Buy_Laptop = "Buy_Laptop"
